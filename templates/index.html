@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cloud Bus Pass System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Cloud-Based Bus Pass System</h1>
+<form action="/apply" method="post">
+<input name="name" placeholder="Name" required><br>
+<input name="email" type="email" placeholder="Email" required><br>
+<input name="route" placeholder="Route" required><br>
+<select name="pass_type">
+<option>Monthly</option>
+<option>Quarterly</option>
+<option>Yearly</option>
+</select><br><br>
+<button type="submit">Generate Pass PDF</button>
+</form>
+</div>
+</body>
+</html>

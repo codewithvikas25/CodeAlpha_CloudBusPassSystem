@@ -1,0 +1,12 @@
+
+CREATE DATABASE buspass_db;
+USE buspass_db;
+
+CREATE TABLE passes(
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(100),
+ email VARCHAR(100),
+ route VARCHAR(100),
+ pass_type VARCHAR(50),
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
